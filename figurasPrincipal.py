@@ -28,19 +28,19 @@ for index, row in df.iterrows():
     #Comprobar si en la lista de figura es c, se corre la función del círculo
     if figura == 'c':
         area, perimetro = circulo(Medida1) #Se va a regresar el valor de area y perimetro, usando el valor guardado en Medida1 cuando figura = c
-        print(f"Área del círculo {circ}: {area}\nPerímetro del círculo: {perimetro}\n") #Print del if
+        print(f"Área del círculo {circ}: {area:.4f}\nPerímetro del círculo: {perimetro:.4f}\n") #Print del if
         circ += 1 #Agregar uno al contador de la figura
 
     #Comprobar si los valores corresponden a un triangulo, t, para usar la funcion de triangulo
     elif figura == 't':
         area, perimetro = triangulo(Medida1, Medida2) #Obtenemos valores de area y perimetro desde la funcion triangulo, que va  atomar los valores de medida1 y medida2 cuando sea un triangulo
-        print(f"Área del triángulo {tria}: {area}\nPerímetro del círculo: {perimetro}\n") #Print cuando es triangulo
+        print(f"Área del triángulo {tria}: {area:.4f}\nPerímetro del círculo: {perimetro:.4f}\n") #Print cuando es triangulo
         tria +=1 #Agregar uno al contador de los triangulos
 
     #Compprobar si ahora la figura es un rectangulo
     elif figura == 'r':
         area, perimetro = rectangulo(Medida1, Medida2) #Obtenemos valores de area y perimetro al llamar la función de rectangulo, que toma los valores Medida1 y Medida2 de las listas guardadas anteriormente
-        print(f"Área del rectángulo {rect}: {area}\nPerímetro del rectángulo: {perimetro}\n")
+        print(f"Área del rectángulo {rect}: {area:.4f}\nPerímetro del rectángulo: {perimetro:.4f}\n")
         rect += 1 #Agregar 1 al contador de las figuras de rectángulos
 
 print("\n\n--- Fin del código... ---")
