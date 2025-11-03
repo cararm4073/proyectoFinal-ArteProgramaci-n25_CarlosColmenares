@@ -7,11 +7,11 @@ def circulo(Medida1):
     area = math.pi * (Medida1)**2
     return perimetro, area #regresar los valores obtenidos
 
-
 def triangulo(Medida1, Medida2):
     #Cálculos de perímetro y área del triángulo (t)
-    perimetro = Medida1 + Medida2
-    area = (Medida1 + Medida2) / 2
+    #Se considera medida1 como los lados de un triángulo equilátero, y medida2 como su altura
+    perimetro = Medida1*3
+    area = (Medida1 * Medida2) / 2
     return perimetro, area #regresar al código inicial los valores obtenidos
 
 def rectangulo(Medida1, Medida2):
