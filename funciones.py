@@ -1,6 +1,6 @@
 import math #Importar la librería de matemáticas de python para facilitar operaciones
 
-def circulo():
+def circulo(Medida1):
     #estamos considerando Medida1 como el radio del círculo
     #Cálculos para obtener perímetro y área de un círculo
     perimetro = 2 * (math.pi * Medida1)
@@ -8,13 +8,13 @@ def circulo():
     return perimetro, area #regresar los valores obtenidos
 
 
-def triangulo():
+def triangulo(Medida1, Medida2):
     #Cálculos de perímetro y área del triángulo (t)
     perimetro = Medida1 + Medida2
     area = (Medida1 + Medida2) / 2
     return perimetro, area #regresar al código inicial los valores obtenidos
 
-def rectangulo():
+def rectangulo(Medida1, Medida2):
     #Cálculos de perímetro y área de un rectángulo (r)
     perimetro = (Medida1 * 2) + (Medida2 * 2)
     area = Medida1 * Medida2
